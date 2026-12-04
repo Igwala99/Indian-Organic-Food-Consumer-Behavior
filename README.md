@@ -135,3 +135,4 @@ Project: Indian Organic Food Consumer Analytics
 Dataset Size: 500 observations
 Tools: Microsoft Excel and Power BI
 Focus: Consumer Behaviour, Purchase Intention and Organic Food Spending
+If you want to collaborate with me on furthering the data analysis objectives, you can reach me via [igwaladaniel@yahoo.com] or [igwaladaniel@gmail.com] or [https://web.facebook.com/igwala.daniel1]
