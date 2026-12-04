@@ -1,4 +1,4 @@
-# Indian Organic Food Consumer Analytics Project
+# Indian Organic Food Consumer Behavior
 
 <img width="608" height="328" alt="Organic Foods" src="https://github.com/user-attachments/assets/a36caee4-a287-4aae-9fc7-d7235b84b824" />
 
