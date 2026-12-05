@@ -1,5 +1,5 @@
 
-# INDIAN ORGANIC FOOD CONSUMER ANALYSIS
+# INDIAN ORGANIC FOOD CONSUMER BEHAVIOR
 ### Excel Data Analytics Project
 
 <img width="608" height="328" alt="Organic Foods" src="https://github.com/user-attachments/assets/a36caee4-a287-4aae-9fc7-d7235b84b824" />
