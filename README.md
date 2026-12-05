@@ -85,9 +85,6 @@ The project addresses the following business questions:
 5. Does price sensitivity affect organic food purchase intention?
 6. Does city tier influence organic food purchasing behaviour?
 7. Are online grocery shoppers more likely to purchase organic products?
-8. Does following nutrition content relate to organic food purchasing?
-9. How does distance to the store affect consumer behaviour?
-10. Which customer segments could be relevant for targeted marketing?
 
 ## 6. Pivot Table Analysis
 
